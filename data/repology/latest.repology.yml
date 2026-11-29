@@ -63,6 +63,17 @@
     - folliekazetani@protonmail.com
   licenses:
     - GPL-3.0-or-later
+- repo: chimera
+  subrepo: user
+  srcname: golangci-lint
+  binname: golangci-lint-bashcomp
+  visiblename: golangci-lint-bashcomp
+  version: 2.10.1
+  origversion: 2.10.1-r6
+  status: outdated
+  summary: Linters runner for Go (bash completions)
+  licenses:
+    - GPL-3.0-or-later
 - repo: alpine_3_20
   subrepo: community
   srcname: golangci-lint
@@ -443,17 +454,6 @@
 - repo: chimera
   subrepo: user
   srcname: golangci-lint
-  binname: golangci-lint-bashcomp
-  visiblename: golangci-lint-bashcomp
-  version: 2.10.1
-  origversion: 2.10.1-r6
-  status: outdated
-  summary: Linters runner for Go (bash completions)
-  licenses:
-    - GPL-3.0-or-later
-- repo: chimera
-  subrepo: user
-  srcname: golangci-lint
   binname: golangci-lint-fishcomp
   visiblename: golangci-lint-fishcomp
   version: 2.10.1
@@ -576,6 +576,25 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-3.0-only AND ISC AND MIT AND MPL-2.0 AND OFL-1.1 AND Unlicense AND (MIT OR Unlicense)
   categories:
     - Unspecified
+- repo: liguros_stable
+  srcname: dev-go/golangci-lint
+  visiblename: dev-go/golangci-lint
+  version: 1.64.6
+  origversion: null
+  status: legacy
+  summary: Fast linters runner for Go
+  maintainers:
+    - williamh@gentoo.org
+  licenses:
+    - GPL-3
+    - Apache-2.0
+    - BSD
+    - BSD-2
+    - ISC
+    - MIT
+    - MPL-2.0
+  categories:
+    - dev-go
 - repo: fedora_rawhide
   subrepo: development
   srcname: golangci-lint
@@ -716,25 +735,6 @@
     - williamh@gentoo.org
   licenses:
     - GPL-3
-  categories:
-    - dev-go
-- repo: liguros_stable
-  srcname: dev-go/golangci-lint
-  visiblename: dev-go/golangci-lint
-  version: 1.64.6
-  origversion: null
-  status: legacy
-  summary: Fast linters runner for Go
-  maintainers:
-    - williamh@gentoo.org
-  licenses:
-    - GPL-3
-    - Apache-2.0
-    - BSD
-    - BSD-2
-    - ISC
-    - MIT
-    - MPL-2.0
   categories:
     - dev-go
 - repo: liguros_stable
@@ -942,9 +942,9 @@
 - repo: nix_stable_26_05
   srcname: golangci-lint
   visiblename: golangci-lint
-  version: 2.14.0
+  version: 2.15.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Fast linters Runner for Go
   maintainers:
     - sandro.jaeckel@gmail.com
