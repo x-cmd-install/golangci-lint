@@ -48,7 +48,7 @@ x install golangci-lint
 
 ## 流行度
 
-- **Star**: 19,555 · **Fork**: 1,641 · **开放 issue**: 2,009 · **贡献者**: 368
+- **Star**: 19,557 · **Fork**: 1,643 · **开放 issue**: 2,009 · **贡献者**: 368
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install golangci-lint
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 27 | 0 | 7 | 1 | 28 |
-| last60d | 2026-09-29 | 1 | 65 | 0 | 20 | 1 | 69 |
-| 90d | 2026-08-30 | 2 | 102 | 0 | 33 | 2 | 108 |
-| last180d | 2026-06-01 | 5 | 198 | 0 | 69 | 4 | 208 |
-| 360d | 2025-12-03 | 20 | 415 | 3 | 147 | 12 | 448 |
-| last720d | 2024-12-08 | 52 | 1048 | 5 | 330 | 17 | 1147 |
+| 30d | 2026-10-30 | 0 | 27 | 0 | 7 | 1 | 21 |
+| last60d | 2026-09-30 | 1 | 64 | 0 | 19 | 1 | 59 |
+| 90d | 2026-08-31 | 2 | 102 | 0 | 33 | 2 | 105 |
+| last180d | 2026-06-02 | 5 | 196 | 0 | 68 | 4 | 201 |
+| 360d | 2025-12-04 | 19 | 413 | 3 | 147 | 12 | 434 |
+| last720d | 2024-12-09 | 52 | 1045 | 5 | 330 | 17 | 1143 |
 
 ## Release 资产
 
@@ -148,6 +148,20 @@ x install golangci-lint
 | [golangci-lint-2.15.0-windows-arm64.zip](https://github.com/golangci/golangci-lint/releases/download/v2.15.0/golangci-lint-2.15.0-windows-arm64.zip) | 13.6 MiB | `native/win/arm64` |
 | [golangci-lint-2.15.0-windows-arm64.zip.sbom.json](https://github.com/golangci/golangci-lint/releases/download/v2.15.0/golangci-lint-2.15.0-windows-arm64.zip.sbom.json) | 331.5 KiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/golangci-lint) 上共有 **82** 个发行版报告此项目。**20** 个 ✅ 已是最新上游版本，**49** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `2.15.0` | ✅ latest |
+| Homebrew | `2.15.0` | ✅ latest |
+| Fedora rawhide | `2.15.0` | ✅ latest |
+| Nix unstable | `2.15.0` | ✅ latest |
+| Void | `2.15.0` | ✅ latest |
+| Alpine edge | `2.14.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.15.0` | ✅ latest |
+
 ## 改进这些数据
 
 golangci-lint 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `golangci-lint` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -157,4 +171,4 @@ golangci-lint 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261128.yml` · 2026-11-28T08:31:39Z._
+_数据快照: `data/card/261129.yml` · 2026-11-29T08:04:37Z._

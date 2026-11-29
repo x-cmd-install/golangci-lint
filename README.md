@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 19,555 · **Forks**: 1,641 · **Open issues**: 2,009 · **Contributors**: 368
+- **Stars**: 19,557 · **Forks**: 1,643 · **Open issues**: 2,009 · **Contributors**: 368
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 27 | 0 | 7 | 1 | 28 |
-| last60d | 2026-09-29 | 1 | 65 | 0 | 20 | 1 | 69 |
-| 90d | 2026-08-30 | 2 | 102 | 0 | 33 | 2 | 108 |
-| last180d | 2026-06-01 | 5 | 198 | 0 | 69 | 4 | 208 |
-| 360d | 2025-12-03 | 20 | 415 | 3 | 147 | 12 | 448 |
-| last720d | 2024-12-08 | 52 | 1048 | 5 | 330 | 17 | 1147 |
+| 30d | 2026-10-30 | 0 | 27 | 0 | 7 | 1 | 21 |
+| last60d | 2026-09-30 | 1 | 64 | 0 | 19 | 1 | 59 |
+| 90d | 2026-08-31 | 2 | 102 | 0 | 33 | 2 | 105 |
+| last180d | 2026-06-02 | 5 | 196 | 0 | 68 | 4 | 201 |
+| 360d | 2025-12-04 | 19 | 413 | 3 | 147 | 12 | 434 |
+| last720d | 2024-12-09 | 52 | 1045 | 5 | 330 | 17 | 1143 |
 
 ## Release assets
 
@@ -148,6 +148,20 @@ Lowest-scoring checks:
 | [golangci-lint-2.15.0-windows-arm64.zip](https://github.com/golangci/golangci-lint/releases/download/v2.15.0/golangci-lint-2.15.0-windows-arm64.zip) | 13.6 MiB | `native/win/arm64` |
 | [golangci-lint-2.15.0-windows-arm64.zip.sbom.json](https://github.com/golangci/golangci-lint/releases/download/v2.15.0/golangci-lint-2.15.0-windows-arm64.zip.sbom.json) | 331.5 KiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **82** distros on [repology.org](https://repology.org/project/golangci-lint). **20** are ✅ on the latest upstream release, **49** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `2.15.0` | ✅ latest |
+| Homebrew | `2.15.0` | ✅ latest |
+| Fedora rawhide | `2.15.0` | ✅ latest |
+| Nix unstable | `2.15.0` | ✅ latest |
+| Void | `2.15.0` | ✅ latest |
+| Alpine edge | `2.14.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.15.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for golangci-lint lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `golangci-lint` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -157,4 +171,4 @@ Install metadata for golangci-lint lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:31:38Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:04:36Z._
