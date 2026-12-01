@@ -26,13 +26,12 @@ Total: **223,323** lines of code across **1689** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.7 / 10**
+Overall score: **8.6 / 10**
 
 Lowest-scoring checks:
 
 - **Fuzzing** (0/10) — project is not fuzzed
 - **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## Source
 
@@ -43,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.15.0` (2026-10-16)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-12-01
 - **Assets in release**: 78
 
 ## Popularity
 
-- **Stars**: 19,560 · **Forks**: 1,643 · **Open issues**: 2,009 · **Contributors**: 368
+- **Stars**: 19,563 · **Forks**: 1,643 · **Open issues**: 2,009 · **Contributors**: 368
 
 ## Totals (cumulative)
 
-- **Releases**: 194 · **Merged PRs**: 3741 · **Open PRs**: 20 · **Closed issues**: 1914 · **Open issues**: 95 · **Commits**: 4316
+- **Releases**: 194 · **Merged PRs**: 3742 · **Open PRs**: 21 · **Closed issues**: 1914 · **Open issues**: 95 · **Commits**: 4317
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 28 | 0 | 7 | 1 | 22 |
-| last60d | 2026-10-01 | 1 | 61 | 0 | 19 | 1 | 60 |
-| 90d | 2026-09-01 | 2 | 101 | 0 | 32 | 2 | 106 |
-| last180d | 2026-06-03 | 5 | 197 | 0 | 68 | 4 | 202 |
-| 360d | 2025-12-05 | 18 | 414 | 3 | 146 | 12 | 435 |
-| last720d | 2024-12-10 | 52 | 1044 | 5 | 330 | 17 | 1141 |
+| 30d | 2026-11-01 | 0 | 23 | 1 | 7 | 1 | 23 |
+| last60d | 2026-10-02 | 1 | 62 | 1 | 16 | 1 | 61 |
+| 90d | 2026-09-02 | 2 | 102 | 1 | 32 | 2 | 107 |
+| last180d | 2026-06-04 | 5 | 196 | 1 | 68 | 4 | 203 |
+| 360d | 2025-12-06 | 18 | 413 | 4 | 146 | 12 | 436 |
+| last720d | 2024-12-11 | 52 | 1043 | 6 | 330 | 17 | 1137 |
 
 ## Release assets
 
@@ -157,4 +156,4 @@ Install metadata for golangci-lint lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:02:34Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:50:46Z._
