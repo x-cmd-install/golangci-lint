@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 194 · **Merged PRs**: 3742 · **Open PRs**: 21 · **Closed issues**: 1914 · **Open issues**: 95 · **Commits**: 4317
+- **Releases**: 194 · **Merged PRs**: 3743 · **Open PRs**: 21 · **Closed issues**: 1914 · **Open issues**: 95 · **Commits**: 4318
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 23 | 1 | 7 | 1 | 23 |
-| last60d | 2026-10-02 | 1 | 62 | 1 | 16 | 1 | 61 |
-| 90d | 2026-09-02 | 2 | 102 | 1 | 32 | 2 | 107 |
-| last180d | 2026-06-04 | 5 | 196 | 1 | 68 | 4 | 203 |
-| 360d | 2025-12-06 | 18 | 413 | 4 | 146 | 12 | 436 |
-| last720d | 2024-12-11 | 52 | 1043 | 6 | 330 | 17 | 1137 |
+| 30d | 2026-11-03 | 0 | 22 | 1 | 6 | 1 | 24 |
+| last60d | 2026-10-04 | 1 | 61 | 1 | 16 | 1 | 62 |
+| 90d | 2026-09-04 | 2 | 98 | 1 | 31 | 2 | 108 |
+| last180d | 2026-06-06 | 5 | 197 | 1 | 65 | 4 | 204 |
+| 360d | 2025-12-08 | 17 | 408 | 4 | 145 | 12 | 437 |
+| last720d | 2024-12-13 | 52 | 1040 | 6 | 326 | 17 | 1135 |
 
 ## Release assets
 
@@ -156,4 +156,4 @@ Install metadata for golangci-lint lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:50:46Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:14:22Z._
