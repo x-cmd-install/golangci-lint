@@ -14,7 +14,7 @@ x install golangci-lint
 
 ## Code insight
 
-Total: **229,315** lines of code across **1692** files in the top 5 languages.
+Total: **229,324** lines of code across **1692** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.16.0` (2026-12-09)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-13
 - **Assets in release**: 78
 
 ## Popularity
 
-- **Stars**: 19,594 · **Forks**: 1,651 · **Open issues**: 2,012 · **Contributors**: 369
+- **Stars**: 19,596 · **Forks**: 1,651 · **Open issues**: 2,012 · **Contributors**: 369
 
 ## Totals (cumulative)
 
-- **Releases**: 195 · **Merged PRs**: 3755 · **Open PRs**: 20 · **Closed issues**: 1918 · **Open issues**: 94 · **Commits**: 4331
+- **Releases**: 195 · **Merged PRs**: 3760 · **Open PRs**: 20 · **Closed issues**: 1918 · **Open issues**: 94 · **Commits**: 4336
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 25 | 0 | 4 | 0 | 29 |
-| last60d | 2026-10-13 | 2 | 56 | 0 | 17 | 1 | 58 |
-| 90d | 2026-09-13 | 3 | 97 | 0 | 34 | 1 | 108 |
-| last180d | 2026-06-15 | 6 | 202 | 0 | 67 | 3 | 212 |
-| 360d | 2025-12-17 | 18 | 411 | 3 | 138 | 11 | 441 |
-| last720d | 2024-12-22 | 53 | 1039 | 5 | 328 | 15 | 1136 |
+| 30d | 2026-11-13 | 1 | 30 | 0 | 4 | 0 | 27 |
+| last60d | 2026-10-14 | 2 | 59 | 0 | 17 | 1 | 54 |
+| 90d | 2026-09-14 | 3 | 102 | 0 | 34 | 1 | 110 |
+| last180d | 2026-06-16 | 6 | 206 | 0 | 67 | 3 | 212 |
+| 360d | 2025-12-18 | 18 | 416 | 3 | 138 | 11 | 440 |
+| last720d | 2024-12-23 | 53 | 1043 | 5 | 328 | 15 | 1139 |
 
 ## Release assets
 
@@ -156,4 +156,4 @@ Install metadata for golangci-lint lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:31:22Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:06:40Z._
