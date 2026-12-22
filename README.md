@@ -18,8 +18,8 @@ Total: **229,323** lines of code across **1692** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 160,689 | 0 | 2 | 47 |
-| Go | 56,401 | 5,574 | 12,547 | 1106 |
+| Json | 160,688 | 0 | 2 | 47 |
+| Go | 56,402 | 5,574 | 12,547 | 1106 |
 | Yaml | 8,599 | 499 | 430 | 506 |
 | Svg | 2,326 | 0 | 0 | 9 |
 | Html | 561 | 0 | 112 | 24 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.16.0` (2026-12-09)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-21
 - **Assets in release**: 78
 
 ## Popularity
 
-- **Stars**: 19,606 · **Forks**: 1,653 · **Open issues**: 2,015 · **Contributors**: 369
+- **Stars**: 19,611 · **Forks**: 1,652 · **Open issues**: 2,018 · **Contributors**: 369
 
 ## Totals (cumulative)
 
-- **Releases**: 195 · **Merged PRs**: 3765 · **Open PRs**: 22 · **Closed issues**: 1920 · **Open issues**: 95 · **Commits**: 4341
+- **Releases**: 195 · **Merged PRs**: 3767 · **Open PRs**: 22 · **Closed issues**: 1923 · **Open issues**: 95 · **Commits**: 4343
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 27 | 2 | 5 | 1 | 26 |
-| last60d | 2026-10-22 | 1 | 56 | 2 | 13 | 2 | 54 |
-| 90d | 2026-09-22 | 3 | 102 | 2 | 32 | 2 | 97 |
-| last180d | 2026-06-24 | 6 | 206 | 2 | 68 | 4 | 212 |
-| 360d | 2025-12-26 | 18 | 414 | 4 | 139 | 11 | 443 |
-| last720d | 2024-12-31 | 53 | 1029 | 7 | 329 | 16 | 1123 |
+| 30d | 2026-11-22 | 1 | 28 | 2 | 8 | 1 | 28 |
+| last60d | 2026-10-23 | 1 | 58 | 2 | 16 | 2 | 56 |
+| 90d | 2026-09-23 | 3 | 102 | 2 | 34 | 2 | 99 |
+| last180d | 2026-06-25 | 6 | 208 | 2 | 71 | 4 | 214 |
+| 360d | 2025-12-27 | 18 | 416 | 4 | 142 | 11 | 445 |
+| last720d | 2025-01-01 | 53 | 1023 | 7 | 330 | 16 | 1125 |
 
 ## Release assets
 
@@ -156,4 +156,4 @@ Install metadata for golangci-lint lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:20:58Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:45:43Z._
