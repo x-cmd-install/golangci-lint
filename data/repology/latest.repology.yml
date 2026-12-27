@@ -1,3 +1,14 @@
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: golangci-lint
+  binname: golangci-lint
+  visiblename: golangci-lint
+  version: 2.16.0
+  origversion: 2.16.0-1
+  status: newest
+  summary: Fast linters runner for Go
+  licenses:
+    - GPL-3.0-only
 - repo: alpine_3_19
   subrepo: community
   srcname: golangci-lint
@@ -102,18 +113,6 @@
     - folliekazetani@protonmail.com
   licenses:
     - GPL-3.0-or-later
-- repo: aur
-  srcname: golangci-lint-v1-bin
-  binname: golangci-lint-v1-bin
-  visiblename: golangci-lint-v1-bin
-  version: 1.64.8
-  origversion: 1.64.8-1
-  status: legacy
-  summary: Fast linters runner for Go (legacy v1)
-  maintainers:
-    - dcelasun@aur
-  licenses:
-    - GPL-3.0
 - repo: alpine_3_21
   subrepo: community
   srcname: golangci-lint
@@ -442,6 +441,18 @@
     - GPL-3.0
   categories:
     - Development/Tools
+- repo: nix_stable_24_05
+  srcname: golangci-lint
+  visiblename: golangci-lint
+  version: 1.58.2
+  origversion: null
+  status: outdated
+  summary: Fast linters Runner for Go
+  maintainers:
+    - sandro.jaeckel@gmail.com
+    - joerg@thalheim.io
+  licenses:
+    - GPL-3.0-or-later
 - repo: altsisyphus
   srcname: golangci-lint
   binnames:
@@ -479,6 +490,18 @@
   summary: Fast linters runner for Go.
   maintainers:
     - ldez@aur
+  licenses:
+    - GPL-3.0
+- repo: aur
+  srcname: golangci-lint-v1-bin
+  binname: golangci-lint-v1-bin
+  visiblename: golangci-lint-v1-bin
+  version: 1.64.8
+  origversion: 1.64.8-1
+  status: legacy
+  summary: Fast linters runner for Go (legacy v1)
+  maintainers:
+    - dcelasun@aur
   licenses:
     - GPL-3.0
 - repo: chimera
@@ -564,6 +587,18 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-3.0-only AND ISC AND MIT AND MPL-2.0 AND Unlicense AND (MIT OR Unlicense)
   categories:
     - Unspecified
+- repo: nix_stable_24_11
+  srcname: golangci-lint
+  visiblename: golangci-lint
+  version: 1.62.2
+  origversion: null
+  status: outdated
+  summary: Fast linters Runner for Go
+  maintainers:
+    - sandro.jaeckel@gmail.com
+    - joerg@thalheim.io
+  licenses:
+    - GPL-3.0-or-later
 - repo: fedora_43
   subrepo: updates
   srcname: golangci-lint
@@ -597,29 +632,6 @@
   categories:
     - Unspecified
 - repo: fedora_44
-  subrepo: updates
-  srcname: golangci-lint
-  binnames:
-    - golangci-lint
-    - golangci-lint-debuginfo
-    - golangci-lint-debugsource
-  visiblename: golangci-lint
-  version: 2.15.0
-  origversion: 2.15.0-2.fc44
-  status: outdated
-  summary: Fast linters runner for Go
-  licenses:
-    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-3.0-only AND ISC AND MIT AND MPL-2.0 AND OFL-1.1 AND Sleepycat AND Unlicense AND (MIT OR Unlicense)
-  categories:
-    - Unspecified
-- repo: homebrew
-  srcname: golangci-lint
-  visiblename: golangci-lint
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Fast linters runner for Go
-- repo: fedora_44
   subrepo: release
   srcname: golangci-lint
   binnames:
@@ -633,6 +645,22 @@
   summary: Fast linters runner for Go
   licenses:
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-3.0-only AND ISC AND MIT AND MPL-2.0 AND Unlicense AND (MIT OR Unlicense)
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: updates
+  srcname: golangci-lint
+  binnames:
+    - golangci-lint
+    - golangci-lint-debuginfo
+    - golangci-lint-debugsource
+  visiblename: golangci-lint
+  version: 2.15.0
+  origversion: 2.15.0-2.fc44
+  status: outdated
+  summary: Fast linters runner for Go
+  licenses:
+    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-3.0-only AND ISC AND MIT AND MPL-2.0 AND OFL-1.1 AND Sleepycat AND Unlicense AND (MIT OR Unlicense)
   categories:
     - Unspecified
 - repo: fedora_45
@@ -695,6 +723,25 @@
     - dutra@freebsd.org
   categories:
     - devel
+- repo: liguros_stable
+  srcname: dev-go/golangci-lint
+  visiblename: dev-go/golangci-lint
+  version: 1.64.6
+  origversion: null
+  status: legacy
+  summary: Fast linters runner for Go
+  maintainers:
+    - williamh@gentoo.org
+  licenses:
+    - GPL-3
+    - Apache-2.0
+    - BSD
+    - BSD-2
+    - ISC
+    - MIT
+    - MPL-2.0
+  categories:
+    - dev-go
 - repo: gentoo
   srcname: dev-go/golangci-lint
   visiblename: dev-go/golangci-lint
@@ -765,6 +812,13 @@
   origversion: null
   status: newest
   summary: Fast linters runner for Go
+- repo: homebrew
+  srcname: golangci-lint
+  visiblename: golangci-lint
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Fast linters runner for Go
 - repo: liguros_stable
   srcname: dev-go/golangci-lint
   visiblename: dev-go/golangci-lint
@@ -823,25 +877,17 @@
     - GPL-3
   categories:
     - dev-go
-- repo: liguros_stable
-  srcname: dev-go/golangci-lint
-  visiblename: dev-go/golangci-lint
-  version: 1.64.6
-  origversion: null
-  status: legacy
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: golangci-lint
+  binname: golangci-lint
+  visiblename: golangci-lint
+  version: 2.16.0
+  origversion: 2.16.0-1
+  status: newest
   summary: Fast linters runner for Go
-  maintainers:
-    - williamh@gentoo.org
   licenses:
-    - GPL-3
-    - Apache-2.0
-    - BSD
-    - BSD-2
-    - ISC
-    - MIT
-    - MPL-2.0
-  categories:
-    - dev-go
+    - GPL-3.0-only
 - repo: liguros_stable
   srcname: dev-go/golangci-lint
   visiblename: dev-go/golangci-lint
@@ -995,52 +1041,6 @@
   summary: Fast linters runner for Go
   licenses:
     - GPL-3.0-only
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: golangci-lint
-  binname: golangci-lint
-  visiblename: golangci-lint
-  version: 2.16.0
-  origversion: 2.16.0-1
-  status: newest
-  summary: Fast linters runner for Go
-  licenses:
-    - GPL-3.0-only
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: golangci-lint
-  binname: golangci-lint
-  visiblename: golangci-lint
-  version: 2.16.0
-  origversion: 2.16.0-1
-  status: newest
-  summary: Fast linters runner for Go
-  licenses:
-    - GPL-3.0-only
-- repo: nix_stable_24_05
-  srcname: golangci-lint
-  visiblename: golangci-lint
-  version: 1.58.2
-  origversion: null
-  status: outdated
-  summary: Fast linters Runner for Go
-  maintainers:
-    - sandro.jaeckel@gmail.com
-    - joerg@thalheim.io
-  licenses:
-    - GPL-3.0-or-later
-- repo: nix_stable_24_11
-  srcname: golangci-lint
-  visiblename: golangci-lint
-  version: 1.62.2
-  origversion: null
-  status: outdated
-  summary: Fast linters Runner for Go
-  maintainers:
-    - sandro.jaeckel@gmail.com
-    - joerg@thalheim.io
-  licenses:
-    - GPL-3.0-or-later
 - repo: nix_stable_25_05
   srcname: golangci-lint
   visiblename: golangci-lint
@@ -1206,6 +1206,30 @@
     - gouranga.das.khulna@gmail.com
   categories:
     - Development
+- repo: vaur
+  srcname: golangci-lint-bin
+  binname: golangci-lint-bin
+  visiblename: golangci-lint-bin
+  version: 2.16.0
+  origversion: 2.16.0-1
+  status: newest
+  summary: Fast linters runner for Go.
+  maintainers:
+    - ldez@aur
+  licenses:
+    - GPL-3.0
+- repo: vaur
+  srcname: golangci-lint-v1-bin
+  binname: golangci-lint-v1-bin
+  visiblename: golangci-lint-v1-bin
+  version: 1.64.8
+  origversion: 1.64.8-1
+  status: legacy
+  summary: Fast linters runner for Go (legacy v1)
+  maintainers:
+    - dcelasun@aur
+  licenses:
+    - GPL-3.0
 - repo: void_x86_64
   subrepo: x86_64
   srcname: golangci-lint
