@@ -42,27 +42,27 @@ x install golangci-lint
 ## 发布
 
 - **最新版本**: `v2.16.0` (2026-12-09)
-- **最近提交**: 2026-12-22
+- **最近提交**: 2026-12-27
 - **Release 含资产**: 78 个
 
 ## 流行度
 
-- **Star**: 19,616 · **Fork**: 1,656 · **开放 issue**: 2,019 · **贡献者**: 369
+- **Star**: 19,617 · **Fork**: 1,656 · **开放 issue**: 2,019 · **贡献者**: 369
 
 ## 累计统计
 
-- **发布数**: 195 · **已合并 PR**: 3768 · **开放 PR**: 22 · **已关闭 issue**: 1924 · **开放 issue**: 95 · **提交数**: 4344
+- **发布数**: 195 · **已合并 PR**: 3771 · **开放 PR**: 24 · **已关闭 issue**: 1924 · **开放 issue**: 95 · **提交数**: 4347
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 28 | 2 | 9 | 1 | 29 |
-| last60d | 2026-10-28 | 1 | 55 | 2 | 16 | 2 | 57 |
-| 90d | 2026-09-28 | 2 | 94 | 2 | 29 | 2 | 100 |
-| last180d | 2026-06-30 | 6 | 204 | 2 | 72 | 4 | 215 |
-| 360d | 2026-01-01 | 18 | 415 | 4 | 143 | 11 | 446 |
-| last720d | 2025-01-06 | 48 | 1010 | 7 | 321 | 16 | 1106 |
+| 30d | 2026-11-28 | 1 | 31 | 4 | 9 | 1 | 21 |
+| last60d | 2026-10-29 | 1 | 58 | 4 | 16 | 2 | 54 |
+| 90d | 2026-09-29 | 2 | 96 | 4 | 29 | 2 | 93 |
+| last180d | 2026-07-01 | 6 | 206 | 4 | 72 | 4 | 211 |
+| 360d | 2026-01-02 | 18 | 418 | 6 | 142 | 11 | 440 |
+| last720d | 2025-01-07 | 48 | 1013 | 9 | 321 | 16 | 1105 |
 
 ## Release 资产
 
@@ -147,20 +147,6 @@ x install golangci-lint
 | [golangci-lint-2.16.0-windows-arm64.zip](https://github.com/golangci/golangci-lint/releases/download/v2.16.0/golangci-lint-2.16.0-windows-arm64.zip) | 13.7 MiB | `native/win/arm64` |
 | [golangci-lint-2.16.0-windows-arm64.zip.sbom.json](https://github.com/golangci/golangci-lint/releases/download/v2.16.0/golangci-lint-2.16.0-windows-arm64.zip.sbom.json) | 331.9 KiB | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/golangci-lint) 上共有 **92** 个发行版报告此项目。**17** 个 ✅ 已是最新上游版本，**57** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `2.16.0` | ✅ latest |
-| Homebrew | `2.16.0` | ✅ latest |
-| Fedora rawhide | `2.15.0` | ⚠️ outdated |
-| Nix unstable | `2.16.0` | ✅ latest |
-| Void | `2.16.0` | ✅ latest |
-| Alpine edge | `2.14.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.16.0` | ✅ latest |
-
 ## 改进这些数据
 
 golangci-lint 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `golangci-lint` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -170,4 +156,4 @@ golangci-lint 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:34:08Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:45:01Z._
