@@ -14,13 +14,13 @@ x install golangci-lint
 
 ## Code insight
 
-Total: **229,399** lines of code across **1697** files in the top 5 languages.
+Total: **229,446** lines of code across **1699** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 160,688 | 0 | 2 | 47 |
-| Go | 56,478 | 5,579 | 12,566 | 1111 |
-| Yaml | 8,599 | 499 | 430 | 506 |
+| Json | 160,707 | 0 | 2 | 47 |
+| Go | 56,500 | 5,581 | 12,570 | 1112 |
+| Yaml | 8,605 | 499 | 431 | 507 |
 | Svg | 2,326 | 0 | 0 | 9 |
 | Html | 561 | 0 | 112 | 24 |
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.16.0` (2026-12-09)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-30
 - **Assets in release**: 78
 
 ## Popularity
 
-- **Stars**: 19,618 · **Forks**: 1,657 · **Open issues**: 2,019 · **Contributors**: 369
+- **Stars**: 19,621 · **Forks**: 1,658 · **Open issues**: 2,019 · **Contributors**: 369
 
 ## Totals (cumulative)
 
-- **Releases**: 195 · **Merged PRs**: 3772 · **Open PRs**: 23 · **Closed issues**: 1924 · **Open issues**: 95 · **Commits**: 4348
+- **Releases**: 195 · **Merged PRs**: 3775 · **Open PRs**: 24 · **Closed issues**: 1924 · **Open issues**: 95 · **Commits**: 4351
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 31 | 3 | 9 | 1 | 0 |
-| last60d | 2026-10-30 | 1 | 59 | 3 | 16 | 2 | 0 |
-| 90d | 2026-09-30 | 2 | 96 | 3 | 28 | 2 | 0 |
-| last180d | 2026-07-02 | 6 | 207 | 3 | 72 | 4 | 0 |
-| 360d | 2026-01-03 | 18 | 418 | 5 | 142 | 11 | 0 |
-| last720d | 2025-01-08 | 48 | 1008 | 8 | 321 | 16 | 1105 |
+| 30d | 2026-11-30 | 1 | 34 | 4 | 9 | 1 | 0 |
+| last60d | 2026-10-31 | 1 | 62 | 4 | 16 | 2 | 0 |
+| 90d | 2026-10-01 | 2 | 95 | 4 | 28 | 2 | 0 |
+| last180d | 2026-07-03 | 6 | 209 | 4 | 71 | 4 | 0 |
+| 360d | 2026-01-04 | 18 | 419 | 6 | 142 | 11 | 0 |
+| last720d | 2025-01-09 | 48 | 1010 | 9 | 320 | 16 | 1103 |
 
 ## Release assets
 
@@ -156,4 +156,4 @@ Install metadata for golangci-lint lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:07:05Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:40:19Z._
