@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 19,626 · **Forks**: 1,659 · **Open issues**: 2,020 · **Contributors**: 369
+- **Stars**: 19,626 · **Forks**: 1,661 · **Open issues**: 2,020 · **Contributors**: 369
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 31 | 4 | 10 | 1 | 25 |
-| last60d | 2026-11-01 | 1 | 56 | 4 | 17 | 2 | 58 |
-| 90d | 2026-10-02 | 2 | 95 | 4 | 26 | 2 | 97 |
-| last180d | 2026-07-04 | 6 | 209 | 4 | 72 | 4 | 215 |
-| 360d | 2026-01-05 | 18 | 419 | 6 | 143 | 11 | 444 |
-| last720d | 2025-01-10 | 48 | 1009 | 9 | 320 | 16 | 1103 |
+| 30d | 2026-12-02 | 1 | 31 | 4 | 10 | 1 | 25 |
+| last60d | 2026-11-02 | 1 | 56 | 4 | 16 | 2 | 58 |
+| 90d | 2026-10-03 | 2 | 93 | 4 | 26 | 2 | 97 |
+| last180d | 2026-07-05 | 6 | 205 | 4 | 72 | 4 | 215 |
+| 360d | 2026-01-06 | 18 | 419 | 6 | 143 | 11 | 444 |
+| last720d | 2025-01-11 | 48 | 1006 | 9 | 319 | 16 | 1103 |
 
 ## Release assets
 
@@ -147,6 +147,20 @@ Lowest-scoring checks:
 | [golangci-lint-2.16.0-windows-arm64.zip](https://github.com/golangci/golangci-lint/releases/download/v2.16.0/golangci-lint-2.16.0-windows-arm64.zip) | 13.7 MiB | `native/win/arm64` |
 | [golangci-lint-2.16.0-windows-arm64.zip.sbom.json](https://github.com/golangci/golangci-lint/releases/download/v2.16.0/golangci-lint-2.16.0-windows-arm64.zip.sbom.json) | 331.9 KiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **92** distros on [repology.org](https://repology.org/project/golangci-lint). **22** are ✅ on the latest upstream release, **52** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `2.16.0` | ✅ latest |
+| Homebrew | `2.16.0` | ✅ latest |
+| Fedora rawhide | `2.15.0` | ⚠️ outdated |
+| Nix unstable | `2.16.0` | ✅ latest |
+| Void | `2.16.0` | ✅ latest |
+| Alpine edge | `2.16.0` | ✅ latest |
+| openSUSE Tumbleweed | `2.16.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for golangci-lint lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `golangci-lint` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -156,4 +170,4 @@ Install metadata for golangci-lint lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:21:50Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:45:09Z._
