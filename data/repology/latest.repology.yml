@@ -74,6 +74,18 @@
     - folliekazetani@protonmail.com
   licenses:
     - GPL-3.0-or-later
+- repo: nix_stable_24_05
+  srcname: golangci-lint
+  visiblename: golangci-lint
+  version: 1.58.2
+  origversion: null
+  status: outdated
+  summary: Fast linters Runner for Go
+  maintainers:
+    - sandro.jaeckel@gmail.com
+    - joerg@thalheim.io
+  licenses:
+    - GPL-3.0-or-later
 - repo: alpine_3_20
   subrepo: community
   srcname: golangci-lint
@@ -243,6 +255,18 @@
     - folliekazetani@protonmail.com
   licenses:
     - GPL-3.0-or-later
+- repo: nix_stable_24_11
+  srcname: golangci-lint
+  visiblename: golangci-lint
+  version: 1.62.2
+  origversion: null
+  status: outdated
+  summary: Fast linters Runner for Go
+  maintainers:
+    - sandro.jaeckel@gmail.com
+    - joerg@thalheim.io
+  licenses:
+    - GPL-3.0-or-later
 - repo: alpine_3_23
   subrepo: community
   srcname: golangci-lint
@@ -378,9 +402,9 @@
   srcname: golangci-lint
   binname: golangci-lint
   visiblename: golangci-lint
-  version: 2.14.0
-  origversion: 2.14.0-r1
-  status: outdated
+  version: 2.16.0
+  origversion: 2.16.0-r0
+  status: newest
   summary: Fast linters runner for Go
   maintainers:
     - folliekazetani@protonmail.com
@@ -391,9 +415,9 @@
   srcname: golangci-lint
   binname: golangci-lint-bash-completion
   visiblename: golangci-lint-bash-completion
-  version: 2.14.0
-  origversion: 2.14.0-r1
-  status: outdated
+  version: 2.16.0
+  origversion: 2.16.0-r0
+  status: newest
   summary: Bash completions for golangci-lint
   maintainers:
     - folliekazetani@protonmail.com
@@ -404,9 +428,9 @@
   srcname: golangci-lint
   binname: golangci-lint-fish-completion
   visiblename: golangci-lint-fish-completion
-  version: 2.14.0
-  origversion: 2.14.0-r1
-  status: outdated
+  version: 2.16.0
+  origversion: 2.16.0-r0
+  status: newest
   summary: Fish completions for golangci-lint
   maintainers:
     - folliekazetani@protonmail.com
@@ -417,9 +441,9 @@
   srcname: golangci-lint
   binname: golangci-lint-zsh-completion
   visiblename: golangci-lint-zsh-completion
-  version: 2.14.0
-  origversion: 2.14.0-r1
-  status: outdated
+  version: 2.16.0
+  origversion: 2.16.0-r0
+  status: newest
   summary: Zsh completions for golangci-lint
   maintainers:
     - folliekazetani@protonmail.com
@@ -441,27 +465,15 @@
     - GPL-3.0
   categories:
     - Development/Tools
-- repo: nix_stable_24_05
-  srcname: golangci-lint
-  visiblename: golangci-lint
-  version: 1.58.2
-  origversion: null
-  status: outdated
-  summary: Fast linters Runner for Go
-  maintainers:
-    - sandro.jaeckel@gmail.com
-    - joerg@thalheim.io
-  licenses:
-    - GPL-3.0-or-later
 - repo: altsisyphus
   srcname: golangci-lint
   binnames:
     - golangci-lint
     - golangci-lint-debuginfo
   visiblename: golangci-lint
-  version: 2.15.0
-  origversion: 2.15.0-alt1
-  status: outdated
+  version: 2.16.0
+  origversion: 2.16.0-alt1
+  status: newest
   summary: Fast linters Runner for Go
   maintainers:
     - aibure@altlinux.org
@@ -587,34 +599,6 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-3.0-only AND ISC AND MIT AND MPL-2.0 AND Unlicense AND (MIT OR Unlicense)
   categories:
     - Unspecified
-- repo: nix_stable_24_11
-  srcname: golangci-lint
-  visiblename: golangci-lint
-  version: 1.62.2
-  origversion: null
-  status: outdated
-  summary: Fast linters Runner for Go
-  maintainers:
-    - sandro.jaeckel@gmail.com
-    - joerg@thalheim.io
-  licenses:
-    - GPL-3.0-or-later
-- repo: fedora_43
-  subrepo: updates
-  srcname: golangci-lint
-  binnames:
-    - golangci-lint
-    - golangci-lint-debuginfo
-    - golangci-lint-debugsource
-  visiblename: golangci-lint
-  version: 2.11.3
-  origversion: 2.11.3-1.fc43
-  status: outdated
-  summary: Fast linters runner for Go
-  licenses:
-    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-3.0-only AND ISC AND MIT AND MPL-2.0 AND Unlicense AND (MIT OR Unlicense)
-  categories:
-    - Unspecified
 - repo: fedora_43
   subrepo: release
   srcname: golangci-lint
@@ -631,8 +615,8 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-3.0-only AND ISC AND MIT AND MPL-2.0 AND Unlicense AND (MIT OR Unlicense)
   categories:
     - Unspecified
-- repo: fedora_44
-  subrepo: release
+- repo: fedora_43
+  subrepo: updates
   srcname: golangci-lint
   binnames:
     - golangci-lint
@@ -640,8 +624,8 @@
     - golangci-lint-debugsource
   visiblename: golangci-lint
   version: 2.11.3
-  origversion: 2.11.3-1.fc44
-  status: legacy
+  origversion: 2.11.3-1.fc43
+  status: outdated
   summary: Fast linters runner for Go
   licenses:
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-3.0-only AND ISC AND MIT AND MPL-2.0 AND Unlicense AND (MIT OR Unlicense)
@@ -663,20 +647,20 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-3.0-only AND ISC AND MIT AND MPL-2.0 AND OFL-1.1 AND Sleepycat AND Unlicense AND (MIT OR Unlicense)
   categories:
     - Unspecified
-- repo: fedora_45
-  subrepo: updates
+- repo: fedora_44
+  subrepo: release
   srcname: golangci-lint
   binnames:
     - golangci-lint
     - golangci-lint-debuginfo
     - golangci-lint-debugsource
   visiblename: golangci-lint
-  version: 2.15.0
-  origversion: 2.15.0-2.fc45
-  status: outdated
+  version: 2.11.3
+  origversion: 2.11.3-1.fc44
+  status: legacy
   summary: Fast linters runner for Go
   licenses:
-    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-3.0-only AND ISC AND MIT AND MPL-2.0 AND OFL-1.1 AND Sleepycat AND Unlicense AND (MIT OR Unlicense)
+    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-3.0-only AND ISC AND MIT AND MPL-2.0 AND Unlicense AND (MIT OR Unlicense)
   categories:
     - Unspecified
 - repo: fedora_45
@@ -693,6 +677,22 @@
   summary: Fast linters runner for Go
   licenses:
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-3.0-only AND ISC AND MIT AND MPL-2.0 AND OFL-1.1 AND Unlicense AND (MIT OR Unlicense)
+  categories:
+    - Unspecified
+- repo: fedora_45
+  subrepo: updates
+  srcname: golangci-lint
+  binnames:
+    - golangci-lint
+    - golangci-lint-debuginfo
+    - golangci-lint-debugsource
+  visiblename: golangci-lint
+  version: 2.15.0
+  origversion: 2.15.0-2.fc45
+  status: outdated
+  summary: Fast linters runner for Go
+  licenses:
+    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-3.0-only AND ISC AND MIT AND MPL-2.0 AND OFL-1.1 AND Sleepycat AND Unlicense AND (MIT OR Unlicense)
   categories:
     - Unspecified
 - repo: fedora_rawhide
